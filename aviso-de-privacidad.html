@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aviso de privacidad integral de Agencia de Enfermería LAZO. Información sobre el tratamiento de datos personales y el ejercicio de derechos ARCO.">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#011756">
+  <title>Aviso de privacidad integral | Agencia de Enfermería LAZO</title>
+  <link rel="canonical" href="https://lazonursing.github.io/lazowebsite/aviso-de-privacidad.html">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@600;700;800&amp;display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #011756;
+      --blue: #0839a3;
+      --bright: #187efc;
+      --cyan: #26acfb;
+      --cream: #f9f4e9;
+      --stone: #dcd3cc;
+      --ink: #24324c;
+      --muted: #47536a;
+      --white: #fff;
+      --display: "Manrope", system-ui, sans-serif;
+      --body: "Inter", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--cream); color: var(--ink); font: 1rem/1.75 var(--body); }
+    a { color: var(--blue); text-underline-offset: .2em; }
+    a:hover { color: var(--navy); }
+    :focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+    h1, h2, h3 { color: var(--navy); font-family: var(--display); line-height: 1.15; }
+    h1 { max-width: 15ch; margin: 0; color: var(--white); font-size: clamp(2.3rem, 6.2vw, 4.4rem); letter-spacing: -.055em; }
+    h2 { margin: 0 0 1rem; font-size: clamp(1.37rem, 2.8vw, 1.85rem); letter-spacing: -.03em; }
+    h3 { margin: 1.5rem 0 .65rem; font-size: 1.05rem; }
+    p { margin: 0 0 .95rem; }
+    p:last-child { margin-bottom: 0; }
+    ul { padding-inline-start: 1.3rem; }
+    li + li { margin-top: .35rem; }
+    .wrap { width: min(72rem, calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; z-index: 2; top: .5rem; left: .75rem; padding: .6rem 1rem; border-radius: .5rem; background: var(--white); }
+    .skip:not(:focus) { clip-path: inset(50%); }
+    .topbar { background: var(--white); border-bottom: 1px solid var(--stone); }
+    .topbar .wrap { min-height: 4.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .35rem 1rem; padding-block: .55rem; }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; color: var(--navy); text-decoration: none; font: 800 1.12rem var(--display); letter-spacing: .12em; }
+    .brand img { display: block; border-radius: .65rem; }
+    .home-link { font-size: .9rem; font-weight: 700; }
+    .hero { position: relative; overflow: hidden; isolation: isolate; padding: clamp(2.5rem, 6vw, 4.6rem) 0; background: var(--navy); }
+    .hero::after { position: absolute; z-index: -1; inset: auto -8rem -24rem auto; width: 44rem; height: 33rem; border: 2px solid var(--cyan); border-radius: 50%; box-shadow: 0 0 0 2.75rem rgba(24,126,252,.2), 0 0 0 5.5rem rgba(38,172,251,.11); content: ""; transform: rotate(-22deg); }
+    .hero h1::before { display: block; width: 3rem; height: .25rem; margin-bottom: 1rem; border-radius: 2rem; background: linear-gradient(90deg, var(--bright), var(--cyan)); content: ""; }
+    .version { margin: 1.15rem 0 0; color: var(--cream); font-size: .94rem; }
+    .layout { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); align-items: start; gap: clamp(1.5rem, 4vw, 3.5rem); margin-block: clamp(1.75rem, 4vw, 3.5rem); }
+    .contents, .document { border: 1px solid var(--stone); border-radius: 1.2rem; background: var(--white); }
+    .contents { padding: 1.25rem; }
+    .contents h2 { margin-bottom: .65rem; font-size: 1rem; }
+    .contents ol { margin: 0; padding-inline-start: 1.35rem; font-size: .89rem; line-height: 1.5; }
+    .contents li + li { margin-top: .55rem; }
+    .document { padding: clamp(1.35rem, 4.5vw, 3.3rem); overflow-wrap: anywhere; }
+    .document section + section { border-top: 1px solid var(--stone); padding-top: 1.75rem; margin-top: 1.75rem; }
+    .document section { scroll-margin-top: 1rem; }
+    .document section:target > h2 { color: var(--blue); }
+    address { margin-bottom: .95rem; color: var(--muted); font-style: normal; }
+    .footer { padding-block: 1.25rem; border-top: 1px solid var(--stone); color: var(--muted); font-size: .88rem; }
+    .footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; }
+    @media (min-width: 55rem) { .contents { position: sticky; top: 1.25rem; } }
+    @media (max-width: 54.99rem) { .layout { grid-template-columns: 1fr; } }
+    @media (max-width: 32rem) { .wrap { width: calc(100% - 2rem); } }
+    @media print {
+      body, .hero { background: white; color: black; }
+      .topbar, .contents, .footer, .skip, .hero::after, .hero h1::before { display: none; }
+      .wrap { width: 100%; }
+      .hero, .document { padding: 0; }
+      .hero h1, .version { color: black; }
+      .layout { display: block; }
+      .document { border: 0; }
+      h2, h3 { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al aviso</a>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Agencia de Enfermería LAZO, inicio">
+        <img src="assets/favicon.png" width="40" height="40" alt="">
+        <span>LAZO</span>
+      </a>
+      <a class="home-link" href="./">Volver al sitio de LAZO</a>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <div class="hero">
+      <div class="wrap">
+        <h1>Aviso de privacidad integral</h1>
+        <!-- Al publicar, registrar aquí la fecha efectiva con un elemento time. -->
+        <p class="version">Agencia de Enfermería LAZO · Versión 1.0</p>
+      </div>
+    </div>
+    <div class="wrap layout">
+      <nav class="contents" aria-labelledby="indice">
+        <h2 id="indice">Contenido del aviso</h2>
+        <ol>
+          <li><a href="#responsable">Responsable y contacto</a></li>
+          <li><a href="#recopilacion">Cómo obtenemos los datos</a></li>
+          <li><a href="#datos">Datos que tratamos</a></li>
+          <li><a href="#sensibles">Datos de salud y consentimiento</a></li>
+          <li><a href="#finalidades">Para qué usamos los datos</a></li>
+          <li><a href="#comunicacion">Con quién compartimos datos</a></li>
+          <li><a href="#derechos">Derechos ARCO y otras solicitudes</a></li>
+          <li><a href="#resguardo">Resguardo y conservación</a></li>
+          <li><a href="#tecnologias">Tecnologías del sitio y WhatsApp</a></li>
+          <li><a href="#representacion">Menores y representación</a></li>
+          <li><a href="#imagenes">Imágenes, testimonios y grabaciones</a></li>
+          <li><a href="#cambios">Cambios al aviso</a></li>
+        </ol>
+      </nav>
+
+      <article class="document" aria-label="Aviso de privacidad integral de LAZO">
+        <section id="responsable">
+          <h2>1. Responsable y contacto</h2>
+          <p><strong>Oscar Daniel Bachomo Garcia</strong>, persona física que opera bajo el nombre comercial <strong>Agencia de Enfermería LAZO</strong> (en adelante, LAZO), es responsable del tratamiento de los datos personales descritos en este aviso, conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares y demás disposiciones aplicables.</p>
+          <address>Domicilio del responsable y para notificaciones<br>Presa Oviachic 554, colonia Lagos de Oriente, Guadalajara, Jalisco, C.P. 44770, México.</address>
+          <p>Para solicitudes de privacidad puede escribir a <a href="mailto:lazonursing@gmail.com">lazonursing@gmail.com</a> o presentar un escrito en el domicilio señalado.</p>
+        </section>
+
+        <section id="recopilacion">
+          <h2>2. Cómo obtenemos los datos</h2>
+          <p>Este aviso se dirige a visitantes del sitio, personas que solicitan o contratan el servicio, pacientes, familiares, representantes y contactos autorizados, así como a aspirantes y colaboradores de LAZO.</p>
+          <p>Las solicitudes de atención y de incorporación se reciben por el WhatsApp oficial enlazado en <a href="./">el sitio de LAZO</a>. El sitio carece de formularios y de pasarela de pago. Las solicitudes de privacidad se atienden por los medios indicados en este aviso. También pueden tratarse documentos y comunicaciones que se generen durante la valoración, contratación y prestación del servicio.</p>
+          <p>Podemos obtener información de la persona titular o de quien acredite estar facultado para proporcionarla, como su representante o un contacto autorizado. Si los datos se reciben de forma indirecta, pondremos el aviso a disposición de la persona titular cuando corresponda y recabaremos su consentimiento o el de su representante cuando sea exigible. En la incorporación de personal podemos consultar fuentes públicas legítimas para verificar acreditaciones.</p>
+        </section>
+
+        <section id="datos">
+          <h2>3. Datos que tratamos</h2>
+          <p>Solicitamos los datos necesarios según la etapa y el perfil de la persona.</p>
+          <ul>
+            <li><strong>Identificación y contacto.</strong> Nombre, teléfono, correo, edad cuando sea pertinente, datos de identificación, parentesco, representación y contactos autorizados.</li>
+            <li><strong>Ubicación y servicio.</strong> Municipio, domicilio o datos del hospital y habitación cuando corresponda, referencias de acceso, perfil de apoyo solicitado, horarios, cotizaciones, folios, comunicaciones, aceptaciones, notas de seguimiento e incidencias.</li>
+            <li><strong>Información fiscal, financiera y patrimonial.</strong> Datos fiscales cuando correspondan, importe, referencia y comprobante de pago. Los pagos se acuerdan con el cliente y pueden realizarse por transferencia bancaria. Para pagar a colaboradores podemos tratar el nombre de la persona titular de la cuenta y la CLABE.</li>
+            <li><strong>Incorporación de colaboradores.</strong> Identificación, datos de contacto, domicilio, currículum, estudios, título, cédula, certificaciones, experiencia, referencias y documentación fiscal o bancaria cuando corresponda.</li>
+            <li><strong>Navegación.</strong> La dirección IP y otros datos técnicos asociados a los servicios que permiten cargar el sitio, según se explica en la sección 9.</li>
+          </ul>
+        </section>
+
+        <section id="sensibles">
+          <h2>4. Datos de salud y consentimiento</h2>
+          <p>En la valoración y atención pueden ser necesarios datos sensibles del paciente, como diagnósticos, antecedentes, alergias, medicamentos, indicaciones médicas, movilidad, dependencia, signos vitales, evolución y datos materno-infantiles. Las fotografías, recetas y otros documentos que revelen el estado de salud reciben la misma protección.</p>
+          <p>Para el primer contacto, comparta únicamente la información básica de su solicitud. LAZO le indicará cuándo y por qué vía proporcionar información clínica. Los datos de salud se usarán para valorar, coordinar, prestar y documentar el cuidado en la medida indispensable.</p>
+          <p>Cuando la ley lo exija, antes de tratar datos sensibles recabaremos el consentimiento expreso y por escrito de la persona titular o de quien legalmente pueda otorgarlo, mediante firma autógrafa, firma electrónica u otro mecanismo de autenticación adecuado. La apertura del chat y el envío de un mensaje inicial no sustituyen ese consentimiento. Los datos financieros o patrimoniales requerirán consentimiento expreso cuando sea exigible. Las excepciones se aplicarán únicamente en los supuestos previstos por la ley.</p>
+        </section>
+
+        <section id="finalidades">
+          <h2>5. Para qué usamos los datos</h2>
+          <h3>Finalidades necesarias</h3>
+          <ul>
+            <li>Responder solicitudes, identificar el tipo de apoyo y preparar cotizaciones.</li>
+            <li>Verificar identidad y facultades de representación, formalizar el servicio, acordar y conciliar pagos, procesar devoluciones y atender obligaciones fiscales cuando correspondan.</li>
+            <li>Valorar las necesidades del paciente, asignar al personal, coordinar horarios, prestar y dar seguimiento a la atención domiciliaria o intrahospitalaria, y gestionar incidencias y quejas.</li>
+            <li>Revisar solicitudes de incorporación, verificar credenciales y referencias, coordinar asignaciones y administrar la relación y los pagos a colaboradores.</li>
+            <li>Atender solicitudes de privacidad, proteger los canales de atención, cumplir obligaciones legales y atender requerimientos legítimos de autoridades.</li>
+          </ul>
+          <h3>Promociones y comunicaciones voluntarias</h3>
+          <p>Con su autorización separada, LAZO podrá enviar por WhatsApp promociones y novedades a clientes y prospectos, y comunicaciones promocionales o sobre oportunidades futuras a aspirantes y colaboradores. Para estos envíos se usarán datos de contacto y preferencias de comunicación. Los datos de salud quedan excluidos.</p>
+          <p>Puede rechazar estos mensajes desde el primer contacto o pedir su baja en cualquier momento. Responda <strong>BAJA</strong> al chat oficial o escriba a <a href="mailto:lazonursing@gmail.com?subject=Baja%20de%20promociones%20LAZO">lazonursing@gmail.com</a> con el asunto «Baja de promociones». Su decisión no afecta la atención, la contratación ni la relación con LAZO.</p>
+        </section>
+
+        <section id="comunicacion">
+          <h2>6. Con quién compartimos datos</h2>
+          <p>El personal asignado recibe únicamente la información necesaria para valorar o prestar el servicio. Los demás datos quedan bajo resguardo de LAZO, con acceso restringido según la función. Cuando alguien trate datos por cuenta de LAZO, deberá seguir sus instrucciones y obligaciones de seguridad y confidencialidad.</p>
+          <p>Según el caso, podemos comunicar datos a quienes tengan derecho a recibirlos, como la persona representante o un contacto autorizado por el paciente. Cuando sea necesario y procedente, podemos comunicarlos a profesionales o instituciones de salud que intervengan en la atención, a instituciones bancarias para gestionar pagos o devoluciones y a autoridades competentes ante requerimientos legítimos.</p>
+          <p>Si el receptor actúa como responsable independiente, LAZO le comunicará las finalidades y condiciones aplicables. Cuando la transferencia requiera consentimiento, informaremos al titular sobre el destinatario, los datos y su finalidad, y recabaremos su aceptación antes de comunicar la información. Las transferencias sin consentimiento se limitarán a las excepciones legales aplicables, incluidas las del artículo 36 de la Ley. LAZO no comunica datos de pacientes a terceros para publicidad.</p>
+        </section>
+
+        <section id="derechos">
+          <h2>7. Derechos ARCO y otras solicitudes</h2>
+          <p>Puede solicitar el acceso a sus datos y a las condiciones de tratamiento, la rectificación de información incorrecta o incompleta, la cancelación cuando proceda o la oposición al tratamiento en los supuestos legales. También puede revocar su consentimiento sin efectos retroactivos o solicitar que se limite el uso o divulgación de sus datos.</p>
+          <p>Escriba a <a href="mailto:lazonursing@gmail.com?subject=Solicitud%20de%20privacidad%20LAZO">lazonursing@gmail.com</a> o presente su solicitud en el domicilio del responsable. Indique su nombre y medio para recibir notificaciones, el derecho que desea ejercer, los datos a los que se refiere (salvo en solicitudes de acceso) y elementos que faciliten localizarlos, como el folio o la fecha del servicio. Si solicita rectificación, describa el cambio y aporte la documentación que lo respalde. Acredite su identidad y, si corresponde, la representación legal. Puede pedir instrucciones para presentar esa documentación de forma segura.</p>
+          <p>Comunicaremos la determinación en un máximo de veinte días hábiles desde que recibamos su solicitud y, si procede, la haremos efectiva dentro de los quince días hábiles posteriores a la respuesta. Cada plazo podrá ampliarse una sola vez por un periodo igual cuando exista justificación en términos de la Ley. El trámite es gratuito, salvo los costos de reproducción o envío permitidos por la normativa.</p>
+          <p>Si existe una obligación de conservación u otra limitación prevista por la ley, le explicaremos su alcance. Si considera vulnerados sus derechos, puede acudir a la <a href="https://www.gob.mx/buengobierno">Secretaría Anticorrupción y Buen Gobierno</a> conforme al procedimiento aplicable.</p>
+        </section>
+
+        <section id="resguardo">
+          <h2>8. Resguardo y conservación</h2>
+          <p>LAZO aplica medidas administrativas, técnicas y físicas proporcionales a los riesgos del tratamiento. El acceso se limita al personal autorizado. La obligación de confidencialidad continúa al terminar el servicio o la colaboración. El personal y los colaboradores deben abstenerse de difundir datos, fotografías o documentos de pacientes en redes sociales, grupos de mensajería o espacios públicos.</p>
+          <p>Conservamos la información durante el tiempo necesario para cumplir las finalidades descritas. Después, cuando corresponda, bloqueamos los datos durante el plazo de conservación aplicable y al concluirlo los suprimimos de forma segura. Los expedientes clínicos sujetos a la NOM-004-SSA3-2012 se conservarán al menos cinco años desde el último acto médico. Si una vulneración afecta significativamente sus derechos patrimoniales o morales, LAZO le informará de inmediato en los términos de la Ley.</p>
+        </section>
+
+        <section id="tecnologias">
+          <h2>9. Tecnologías del sitio y WhatsApp</h2>
+          <ul>
+            <li><strong>GitHub Pages.</strong> Es el proveedor de alojamiento. GitHub registra y conserva la dirección IP de quienes visitan la página con fines de seguridad. Consulte su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.</li>
+            <li><strong>Google Fonts.</strong> El navegador solicita las tipografías a Google. La solicitud técnica puede incluir la dirección IP y datos del navegador. Consulte la <a href="https://policies.google.com/privacy?hl=es-MX">política de privacidad de Google</a>.</li>
+            <li><strong>WhatsApp.</strong> Al abrir el enlace, la plataforma puede tratar datos de cuenta, dispositivo y uso conforme a su <a href="https://www.whatsapp.com/legal/privacy-policy">política de privacidad</a>. LAZO trata los datos de las solicitudes y los mensajes que recibe conforme a este aviso.</li>
+          </ul>
+          <p>El código del sitio de LAZO no instala cookies propias ni incorpora herramientas de analítica o píxeles publicitarios. Puede gestionar cookies y el acceso a recursos externos desde las opciones de su navegador. Los servicios externos se rigen por sus propias políticas cuando usted los utiliza.</p>
+        </section>
+
+        <section id="representacion">
+          <h2>10. Menores de edad y representación</h2>
+          <p>La solicitud de atención para menores de edad, incluidos neonatos, deberá tramitarla una persona facultada para representarlos. LAZO verificará esas facultades y recabará el consentimiento que corresponda. Para personas adultas, LAZO respetará su voluntad y verificará la representación cuando proceda.</p>
+        </section>
+
+        <section id="imagenes">
+          <h2>11. Imágenes, testimonios y grabaciones</h2>
+          <p>Las imágenes o documentos clínicos que sean indispensables para la atención se tratarán como datos sensibles. Cualquier uso de imágenes identificables o testimonios para difusión requerirá una autorización específica y separada, cuando resulte legalmente procedente. Si LAZO llega a implementar grabaciones de llamadas, informará de ello antes de iniciar la grabación y recabará el consentimiento aplicable.</p>
+        </section>
+
+        <section id="cambios">
+          <h2>12. Cambios al aviso</h2>
+          <p>Las actualizaciones se publicarán en <a href="aviso-de-privacidad.html">esta misma página</a>, con su fecha y versión. Cuando corresponda dar aviso directo, utilizaremos el medio de contacto facilitado y volveremos a solicitar el consentimiento si la ley lo exige.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="wrap">
+      <span>Agencia de Enfermería LAZO</span>
+      <a href="mailto:lazonursing@gmail.com">Contacto de privacidad</a>
+    </div>
+  </footer>
+</body>
+</html>
